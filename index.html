@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Special Message</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fahkwang:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <input type="text" id="myInput" placeholder="Enter your nickname">
+        <button onclick="getValue()">Enter</button>
+
+        <div id="resultArea">
+            <p id="messageText">Please enter your real nickname<span id="output"></span></p>
+            <div id="specialContent"></div>
+        </div>
+    </div>
+
+    <script>
+        function getValue() {
+            const name = document.getElementById("myInput").value.trim();
+            const output = document.getElementById("output");
+            const specialContent = document.getElementById("specialContent");
+            const messageText = document.getElementById("messageText");
+
+            // ล้างค่าเก่า
+            specialContent.innerHTML = "";
+            output.innerText = "";
+
+            if (name.toLowerCase() === "pat") {
+    // เพิ่ม <br> เพื่อเว้นบรรทัด และใช้ <div> ครอบเพื่อความสวยงาม
+    messageText.innerHTML = `
+        <div style="font-size: 1.5rem; margin-bottom: 15px;">
+            Yock love Pat na <br> 
+            <span style="font-size: 1.1rem; color: #ff4d6d;">I promise to be better.</span>
+        </div>
+    `;
+    
+    // ส่วนแสดงรูปภาพและหัวใจ (เหมือนเดิม)
+    specialContent.innerHTML = `
+        <div class="meme-container">
+            <img src="https://i.pinimg.com/736x/10/bb/c5/10bbc5109fc6077107d91e76b8fda885.jpg">
+        </div>
+        <div class="heart">❤️</div>
+    `;
+} else {
+                messageText.innerHTML = "Result: <span id='output'>You are not important enough for the creator to care.</span>";
+            }
+        }
+    </script>
+</body>
+</html>
