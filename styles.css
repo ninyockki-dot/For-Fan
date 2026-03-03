@@ -1,0 +1,58 @@
+/* ตั้งค่าฟอนต์ Fahkwang ให้ทั้งหน้า */
+* {
+    font-family: 'Fahkwang', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #fff5f7; /* เพิ่มสีพื้นหลังหวานๆ นิดนึง */
+}
+
+input, button {
+    font-size: 1rem;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    cursor: pointer;
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff758f;
+}
+
+#resultArea {
+    margin-top: 30px;
+}
+
+.meme-container img {
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* หัวใจขยับได้ (Loop 4 วินาที) */
+.heart {
+    font-size: 60px;
+    display: inline-block;
+    animation: heartPulse 4s infinite ease-in-out;
+}
+
+@keyframes heartPulse {
+    0% { transform: scale(0.5); opacity: 0.5; } /* วินาทีแรก: เล็กและจาง */
+    50% { transform: scale(2.5); opacity: 1; }  /* ค่อยๆ ใหญ่ขึ้น */
+    100% { transform: scale(0.5); opacity: 0.5; } /* กลับมาเล็ก */
+}
